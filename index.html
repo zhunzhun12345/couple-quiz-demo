@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e332b">
+  <title>情侣适配度测试 · 免费试玩</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><span aria-hidden="true">缘</span> 情侣适配度测试</header>
+<main>
+  <section id="home" class="panel home" aria-labelledby="title">
+    <div class="intro">
+      <p class="eyebrow">山水相逢 · 古人照今人</p>
+      <h1 id="title">情侣<br>适配度测试</h1>
+      <p>从八个日常选择里，看看你在亲密关系中像哪位历史人物。</p>
+      <button id="start">开始测试</button>
+      <p class="small">免费试玩 · 8 道单选题</p>
+    </div>
+    <div class="landscape" aria-hidden="true"><i></i><b></b></div>
+  </section>
+  <section id="quiz" class="panel quiz" aria-labelledby="question" hidden>
+    <div class="row"><span id="saved"></span><span id="position"></span></div>
+    <progress id="progress" max="8" value="0" aria-label="答题进度"></progress>
+    <form id="form">
+      <h2 id="question" tabindex="-1"></h2>
+      <fieldset id="options" aria-labelledby="question"></fieldset>
+      <div class="row actions">
+        <button id="back" class="secondary" type="button">上一题</button>
+        <button id="next" type="submit" disabled>下一题</button>
+      </div>
+    </form>
+  </section>
+  <section id="result" hidden>
+    <article class="panel" aria-labelledby="person">
+      <div class="banner">
+        <span id="type" class="ribbon"></span>
+        <p class="eyebrow">我的情侣适配度测试结果</p>
+        <h2 id="person" tabindex="-1"></h2>
+        <p id="motto"></p>
+      </div>
+      <div class="details">
+        <ul id="traits" aria-label="性格特点"></ul>
+        <dl>
+          <div><dt>匹配理由</dt><dd id="reason"></dd></div>
+          <div><dt>隐藏优势</dt><dd id="strength"></dd></div>
+          <div><dt>相处偏好</dt><dd id="relationship"></dd></div>
+          <div><dt>趣味彩蛋</dt><dd id="easter"></dd></div>
+        </dl>
+      </div>
+    </article>
+    <div class="result-actions">
+      <button id="restart">重新测试</button>
+      <p class="small">截图保存上方结果卡，分享给想一起测的人。</p>
+    </div>
+  </section>
+  <noscript><p>请启用 JavaScript 后重新打开网页。</p></noscript>
+</main>
+<footer>趣味人格测试 · 仅供娱乐</footer>
+</body>
+</html>
+
